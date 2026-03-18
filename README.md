@@ -1,3 +1,3 @@
-- Computer Engineer with big dreams 🖥️🔥
+- Computer Engineer with big dreams 👨🏻‍💻🔥
 - Sharing my progress in code world 🌎
-- Mexicano 🇲🇽
+- Passionate for gaming, coding and music 👾🎵
